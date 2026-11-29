@@ -1,47 +1,15 @@
 {
-  "generated_at": "2026-11-15T13:21:28.072591+00:00",
+  "generated_at": "2026-11-29T14:57:03.743141+00:00",
   "methodology": {
     "recency_halflife_days": 365,
     "prior_strength_capacity_units": 3.0,
     "capacity_unit": 40,
-    "campus_wide_rate_per_40_capacity": 0.2271,
-    "data_coverage_months": 21,
+    "campus_wide_rate_per_40_capacity": 0.2475,
+    "data_coverage_months": 22,
     "neighbor_max_m": 600,
     "neighbor_k": 3
   },
   "zones": [
-    {
-      "id": "zone-004",
-      "name": "Lot 7",
-      "lat": 30.618984,
-      "lon": -96.341099,
-      "status": "rated",
-      "grade": "A+",
-      "estimated": false,
-      "incident_count": 1,
-      "weighted_incident_count": 0.96,
-      "rack_capacity": 680,
-      "rack_count": 14,
-      "smoothed_incidents_per_40_capacity": 0.082,
-      "confidence": "high",
-      "has_reports": true
-    },
-    {
-      "id": "zone-005",
-      "name": "West Campus Garage",
-      "lat": 30.608927,
-      "lon": -96.343864,
-      "status": "rated",
-      "grade": "A+",
-      "estimated": false,
-      "incident_count": 1,
-      "weighted_incident_count": 0.92,
-      "rack_capacity": 600,
-      "rack_count": 5,
-      "smoothed_incidents_per_40_capacity": 0.089,
-      "confidence": "high",
-      "has_reports": true
-    },
     {
       "id": "zone-026",
       "name": "Mosher Lane",
@@ -51,26 +19,10 @@
       "grade": "A+",
       "estimated": false,
       "incident_count": 3,
-      "weighted_incident_count": 1.69,
+      "weighted_incident_count": 1.64,
       "rack_capacity": 820,
       "rack_count": 6,
-      "smoothed_incidents_per_40_capacity": 0.101,
-      "confidence": "high",
-      "has_reports": true
-    },
-    {
-      "id": "zone-001",
-      "name": "Krueger Residence Hall",
-      "lat": 30.616029,
-      "lon": -96.336175,
-      "status": "rated",
-      "grade": "A+",
-      "estimated": false,
-      "incident_count": 2,
-      "weighted_incident_count": 1.03,
-      "rack_capacity": 480,
-      "rack_count": 8,
-      "smoothed_incidents_per_40_capacity": 0.114,
+      "smoothed_incidents_per_40_capacity": 0.102,
       "confidence": "high",
       "has_reports": true
     },
@@ -80,13 +32,13 @@
       "lat": 30.616544,
       "lon": -96.341231,
       "status": "rated",
-      "grade": "A",
+      "grade": "A+",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.74,
+      "weighted_incident_count": 0.72,
       "rack_capacity": 370,
       "rack_count": 9,
-      "smoothed_incidents_per_40_capacity": 0.116,
+      "smoothed_incidents_per_40_capacity": 0.12,
       "confidence": "high",
       "has_reports": true
     },
@@ -96,14 +48,30 @@
       "lat": 30.6053,
       "lon": -96.350891,
       "status": "rated",
-      "grade": "A",
+      "grade": "A+",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.66,
+      "weighted_incident_count": 0.65,
       "rack_capacity": 318,
       "rack_count": 4,
-      "smoothed_incidents_per_40_capacity": 0.123,
+      "smoothed_incidents_per_40_capacity": 0.127,
       "confidence": "medium",
+      "has_reports": true
+    },
+    {
+      "id": "zone-057",
+      "name": "Reed Arena",
+      "lat": 30.605169,
+      "lon": -96.347232,
+      "status": "rated",
+      "grade": "A+",
+      "estimated": false,
+      "incident_count": 1,
+      "weighted_incident_count": 0.97,
+      "rack_capacity": 420,
+      "rack_count": 2,
+      "smoothed_incidents_per_40_capacity": 0.127,
+      "confidence": "high",
       "has_reports": true
     },
     {
@@ -115,11 +83,27 @@
       "grade": "A",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.71,
+      "weighted_incident_count": 0.7,
       "rack_capacity": 320,
       "rack_count": 5,
-      "smoothed_incidents_per_40_capacity": 0.127,
+      "smoothed_incidents_per_40_capacity": 0.131,
       "confidence": "medium",
+      "has_reports": true
+    },
+    {
+      "id": "zone-004",
+      "name": "Lot 7",
+      "lat": 30.618984,
+      "lon": -96.341099,
+      "status": "rated",
+      "grade": "A",
+      "estimated": false,
+      "incident_count": 2,
+      "weighted_incident_count": 1.9,
+      "rack_capacity": 680,
+      "rack_count": 14,
+      "smoothed_incidents_per_40_capacity": 0.132,
+      "confidence": "high",
       "has_reports": true
     },
     {
@@ -131,10 +115,10 @@
       "grade": "A",
       "estimated": false,
       "incident_count": 2,
-      "weighted_incident_count": 1.14,
+      "weighted_incident_count": 1.11,
       "rack_capacity": 340,
       "rack_count": 4,
-      "smoothed_incidents_per_40_capacity": 0.159,
+      "smoothed_incidents_per_40_capacity": 0.161,
       "confidence": "medium",
       "has_reports": true
     },
@@ -147,10 +131,10 @@
       "grade": "A",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.94,
+      "weighted_incident_count": 0.92,
       "rack_capacity": 280,
       "rack_count": 2,
-      "smoothed_incidents_per_40_capacity": 0.163,
+      "smoothed_incidents_per_40_capacity": 0.166,
       "confidence": "medium",
       "has_reports": true
     },
@@ -160,13 +144,13 @@
       "lat": 30.620169,
       "lon": -96.339445,
       "status": "rated",
-      "grade": "B",
+      "grade": "A",
       "estimated": false,
       "incident_count": 3,
-      "weighted_incident_count": 1.9,
+      "weighted_incident_count": 1.85,
       "rack_capacity": 500,
       "rack_count": 7,
-      "smoothed_incidents_per_40_capacity": 0.167,
+      "smoothed_incidents_per_40_capacity": 0.168,
       "confidence": "high",
       "has_reports": true
     },
@@ -179,10 +163,10 @@
       "grade": "B",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.51,
+      "weighted_incident_count": 0.5,
       "rack_capacity": 160,
       "rack_count": 4,
-      "smoothed_incidents_per_40_capacity": 0.17,
+      "smoothed_incidents_per_40_capacity": 0.177,
       "confidence": "medium",
       "has_reports": true
     },
@@ -195,10 +179,10 @@
       "grade": "B",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.89,
+      "weighted_incident_count": 0.87,
       "rack_capacity": 240,
       "rack_count": 6,
-      "smoothed_incidents_per_40_capacity": 0.174,
+      "smoothed_incidents_per_40_capacity": 0.179,
       "confidence": "medium",
       "has_reports": true
     },
@@ -211,10 +195,42 @@
       "grade": "B",
       "estimated": false,
       "incident_count": 3,
-      "weighted_incident_count": 1.84,
+      "weighted_incident_count": 1.79,
       "rack_capacity": 440,
       "rack_count": 5,
-      "smoothed_incidents_per_40_capacity": 0.18,
+      "smoothed_incidents_per_40_capacity": 0.181,
+      "confidence": "high",
+      "has_reports": true
+    },
+    {
+      "id": "zone-001",
+      "name": "Krueger Residence Hall",
+      "lat": 30.616029,
+      "lon": -96.336175,
+      "status": "rated",
+      "grade": "B",
+      "estimated": false,
+      "incident_count": 3,
+      "weighted_incident_count": 1.98,
+      "rack_capacity": 480,
+      "rack_count": 8,
+      "smoothed_incidents_per_40_capacity": 0.181,
+      "confidence": "high",
+      "has_reports": true
+    },
+    {
+      "id": "zone-005",
+      "name": "West Campus Garage",
+      "lat": 30.608927,
+      "lon": -96.343864,
+      "status": "rated",
+      "grade": "B",
+      "estimated": false,
+      "incident_count": 3,
+      "weighted_incident_count": 2.82,
+      "rack_capacity": 600,
+      "rack_count": 5,
+      "smoothed_incidents_per_40_capacity": 0.198,
       "confidence": "high",
       "has_reports": true
     },
@@ -227,10 +243,10 @@
       "grade": "B",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.51,
+      "weighted_incident_count": 0.5,
       "rack_capacity": 120,
       "rack_count": 4,
-      "smoothed_incidents_per_40_capacity": 0.198,
+      "smoothed_incidents_per_40_capacity": 0.206,
       "confidence": "medium",
       "has_reports": true
     },
@@ -243,43 +259,11 @@
       "grade": "B",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.72,
+      "weighted_incident_count": 0.7,
       "rack_capacity": 140,
       "rack_count": 2,
-      "smoothed_incidents_per_40_capacity": 0.216,
+      "smoothed_incidents_per_40_capacity": 0.222,
       "confidence": "medium",
-      "has_reports": true
-    },
-    {
-      "id": "zone-060",
-      "name": "Hotard Hall",
-      "lat": 30.618066,
-      "lon": -96.344582,
-      "status": "rated",
-      "grade": "B",
-      "estimated": false,
-      "incident_count": 3,
-      "weighted_incident_count": 1.76,
-      "rack_capacity": 240,
-      "rack_count": 5,
-      "smoothed_incidents_per_40_capacity": 0.271,
-      "confidence": "medium",
-      "has_reports": true
-    },
-    {
-      "id": "zone-056",
-      "name": "White Creek",
-      "lat": 30.607402,
-      "lon": -96.355515,
-      "status": "rated",
-      "grade": "C",
-      "estimated": false,
-      "incident_count": 8,
-      "weighted_incident_count": 6.79,
-      "rack_capacity": 950,
-      "rack_count": 6,
-      "smoothed_incidents_per_40_capacity": 0.279,
-      "confidence": "high",
       "has_reports": true
     },
     {
@@ -291,10 +275,10 @@
       "grade": "C",
       "estimated": false,
       "incident_count": 2,
-      "weighted_incident_count": 1.44,
+      "weighted_incident_count": 1.4,
       "rack_capacity": 176,
       "rack_count": 8,
-      "smoothed_incidents_per_40_capacity": 0.287,
+      "smoothed_incidents_per_40_capacity": 0.29,
       "confidence": "medium",
       "has_reports": true
     },
@@ -307,10 +291,10 @@
       "grade": "C",
       "estimated": false,
       "incident_count": 6,
-      "weighted_incident_count": 4.81,
+      "weighted_incident_count": 4.68,
       "rack_capacity": 620,
       "rack_count": 12,
-      "smoothed_incidents_per_40_capacity": 0.297,
+      "smoothed_incidents_per_40_capacity": 0.293,
       "confidence": "high",
       "has_reports": true
     },
@@ -323,26 +307,26 @@
       "grade": "C",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.96,
+      "weighted_incident_count": 0.94,
       "rack_capacity": 100,
       "rack_count": 3,
-      "smoothed_incidents_per_40_capacity": 0.299,
+      "smoothed_incidents_per_40_capacity": 0.306,
       "confidence": "low",
       "has_reports": true
     },
     {
-      "id": "zone-027",
-      "name": "Dunn Residence Hall",
-      "lat": 30.615157,
-      "lon": -96.337572,
+      "id": "zone-022",
+      "name": "Memorial Student Center",
+      "lat": 30.612384,
+      "lon": -96.340948,
       "status": "rated",
       "grade": "C",
       "estimated": false,
-      "incident_count": 7,
-      "weighted_incident_count": 4.48,
-      "rack_capacity": 550,
-      "rack_count": 6,
-      "smoothed_incidents_per_40_capacity": 0.308,
+      "incident_count": 5,
+      "weighted_incident_count": 3.54,
+      "rack_capacity": 400,
+      "rack_count": 3,
+      "smoothed_incidents_per_40_capacity": 0.329,
       "confidence": "high",
       "has_reports": true
     },
@@ -355,26 +339,26 @@
       "grade": "C",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.53,
+      "weighted_incident_count": 0.52,
       "rack_capacity": 30,
       "rack_count": 1,
-      "smoothed_incidents_per_40_capacity": 0.323,
+      "smoothed_incidents_per_40_capacity": 0.336,
       "confidence": "low",
       "has_reports": true
     },
     {
-      "id": "zone-022",
-      "name": "Memorial Student Center",
-      "lat": 30.612384,
-      "lon": -96.340948,
+      "id": "zone-056",
+      "name": "White Creek",
+      "lat": 30.607402,
+      "lon": -96.355515,
       "status": "rated",
-      "grade": "D",
+      "grade": "C",
       "estimated": false,
-      "incident_count": 5,
-      "weighted_incident_count": 3.64,
-      "rack_capacity": 400,
-      "rack_count": 3,
-      "smoothed_incidents_per_40_capacity": 0.332,
+      "incident_count": 10,
+      "weighted_incident_count": 8.53,
+      "rack_capacity": 950,
+      "rack_count": 6,
+      "smoothed_incidents_per_40_capacity": 0.347,
       "confidence": "high",
       "has_reports": true
     },
@@ -384,14 +368,46 @@
       "lat": 30.613027,
       "lon": -96.353265,
       "status": "rated",
-      "grade": "D",
+      "grade": "C",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.67,
+      "weighted_incident_count": 0.65,
       "rack_capacity": 30,
       "rack_count": 2,
-      "smoothed_incidents_per_40_capacity": 0.359,
+      "smoothed_incidents_per_40_capacity": 0.371,
       "confidence": "low",
+      "has_reports": true
+    },
+    {
+      "id": "zone-027",
+      "name": "Dunn Residence Hall",
+      "lat": 30.615157,
+      "lon": -96.337572,
+      "status": "rated",
+      "grade": "D",
+      "estimated": false,
+      "incident_count": 9,
+      "weighted_incident_count": 6.18,
+      "rack_capacity": 550,
+      "rack_count": 6,
+      "smoothed_incidents_per_40_capacity": 0.413,
+      "confidence": "high",
+      "has_reports": true
+    },
+    {
+      "id": "zone-060",
+      "name": "Hotard Hall",
+      "lat": 30.618066,
+      "lon": -96.344582,
+      "status": "rated",
+      "grade": "D",
+      "estimated": false,
+      "incident_count": 5,
+      "weighted_incident_count": 3.65,
+      "rack_capacity": 240,
+      "rack_count": 5,
+      "smoothed_incidents_per_40_capacity": 0.489,
+      "confidence": "medium",
       "has_reports": true
     },
     {
@@ -403,26 +419,10 @@
       "grade": "D",
       "estimated": false,
       "incident_count": 2,
-      "weighted_incident_count": 1.17,
+      "weighted_incident_count": 1.14,
       "rack_capacity": 14,
       "rack_count": 1,
-      "smoothed_incidents_per_40_capacity": 0.552,
-      "confidence": "low",
-      "has_reports": true
-    },
-    {
-      "id": "zone-045",
-      "name": "The Gardens Community Center",
-      "lat": 30.626541,
-      "lon": -96.340086,
-      "status": "rated",
-      "grade": "D",
-      "estimated": false,
-      "incident_count": 2,
-      "weighted_incident_count": 1.62,
-      "rack_capacity": 6,
-      "rack_count": 1,
-      "smoothed_incidents_per_40_capacity": 0.731,
+      "smoothed_incidents_per_40_capacity": 0.561,
       "confidence": "low",
       "has_reports": true
     },
@@ -434,12 +434,28 @@
       "status": "rated",
       "grade": "D",
       "estimated": false,
-      "incident_count": 10,
-      "weighted_incident_count": 8.65,
+      "incident_count": 9,
+      "weighted_incident_count": 7.55,
       "rack_capacity": 386,
       "rack_count": 11,
-      "smoothed_incidents_per_40_capacity": 0.738,
+      "smoothed_incidents_per_40_capacity": 0.655,
       "confidence": "high",
+      "has_reports": true
+    },
+    {
+      "id": "zone-045",
+      "name": "The Gardens Community Center",
+      "lat": 30.626541,
+      "lon": -96.340086,
+      "status": "rated",
+      "grade": "D",
+      "estimated": false,
+      "incident_count": 2,
+      "weighted_incident_count": 1.58,
+      "rack_capacity": 6,
+      "rack_count": 1,
+      "smoothed_incidents_per_40_capacity": 0.736,
+      "confidence": "low",
       "has_reports": true
     },
     {
@@ -450,11 +466,11 @@
       "status": "rated",
       "grade": "F",
       "estimated": false,
-      "incident_count": 5,
-      "weighted_incident_count": 4.22,
+      "incident_count": 6,
+      "weighted_incident_count": 5.08,
       "rack_capacity": 80,
       "rack_count": 2,
-      "smoothed_incidents_per_40_capacity": 0.98,
+      "smoothed_incidents_per_40_capacity": 1.164,
       "confidence": "low",
       "has_reports": true
     },
@@ -467,10 +483,10 @@
       "grade": "F",
       "estimated": false,
       "incident_count": 24,
-      "weighted_incident_count": 16.54,
+      "weighted_incident_count": 16.11,
       "rack_capacity": 370,
       "rack_count": 5,
-      "smoothed_incidents_per_40_capacity": 1.406,
+      "smoothed_incidents_per_40_capacity": 1.376,
       "confidence": "high",
       "has_reports": true
     },
@@ -483,10 +499,10 @@
       "grade": "F",
       "estimated": false,
       "incident_count": 8,
-      "weighted_incident_count": 4.68,
+      "weighted_incident_count": 4.56,
       "rack_capacity": 10,
       "rack_count": 1,
-      "smoothed_incidents_per_40_capacity": 1.65,
+      "smoothed_incidents_per_40_capacity": 1.631,
       "confidence": "low",
       "has_reports": true
     },
@@ -499,10 +515,10 @@
       "grade": "F",
       "estimated": false,
       "incident_count": 10,
-      "weighted_incident_count": 7.44,
+      "weighted_incident_count": 7.24,
       "rack_capacity": 75,
       "rack_count": 22,
-      "smoothed_incidents_per_40_capacity": 1.666,
+      "smoothed_incidents_per_40_capacity": 1.638,
       "confidence": "low",
       "has_reports": true
     },
@@ -515,10 +531,10 @@
       "grade": "F",
       "estimated": false,
       "incident_count": 9,
-      "weighted_incident_count": 6.9,
+      "weighted_incident_count": 6.72,
       "rack_capacity": 10,
       "rack_count": 1,
-      "smoothed_incidents_per_40_capacity": 2.334,
+      "smoothed_incidents_per_40_capacity": 2.296,
       "confidence": "low",
       "has_reports": true
     },
@@ -544,7 +560,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 800,
       "rack_count": 10,
-      "estimated_incidents_per_40_capacity": 0.219,
+      "estimated_incidents_per_40_capacity": 0.221,
       "confidence": "high",
       "has_reports": false
     },
@@ -569,7 +585,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 472,
       "rack_count": 17,
-      "estimated_incidents_per_40_capacity": 1.232,
+      "estimated_incidents_per_40_capacity": 1.22,
       "confidence": "high",
       "has_reports": false
     },
@@ -579,7 +595,7 @@
       "lat": 30.61596,
       "lon": -96.352508,
       "status": "no_reports",
-      "grade": "D",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -593,7 +609,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 30,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.359,
+      "estimated_incidents_per_40_capacity": 0.371,
       "confidence": "medium",
       "has_reports": false
     },
@@ -619,7 +635,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.438,
+      "estimated_incidents_per_40_capacity": 0.421,
       "confidence": "medium",
       "has_reports": false
     },
@@ -629,7 +645,7 @@
       "lat": 30.611408,
       "lon": -96.354644,
       "status": "no_reports",
-      "grade": "D",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -644,7 +660,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.332,
+      "estimated_incidents_per_40_capacity": 0.363,
       "confidence": "high",
       "has_reports": false
     },
@@ -654,7 +670,7 @@
       "lat": 30.603689,
       "lon": -96.353949,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -669,7 +685,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.192,
+      "estimated_incidents_per_40_capacity": 0.224,
       "confidence": "medium",
       "has_reports": false
     },
@@ -679,7 +695,7 @@
       "lat": 30.601993,
       "lon": -96.35947,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -689,7 +705,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 4,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -699,7 +715,7 @@
       "lat": 30.597363,
       "lon": -96.35349,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -709,7 +725,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 40,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -719,7 +735,7 @@
       "lat": 30.61011,
       "lon": -96.35002,
       "status": "no_reports",
-      "grade": "D",
+      "grade": "F",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -735,7 +751,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 250,
       "rack_count": 5,
-      "estimated_incidents_per_40_capacity": 0.655,
+      "estimated_incidents_per_40_capacity": 0.761,
       "confidence": "high",
       "has_reports": false
     },
@@ -761,7 +777,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 450,
       "rack_count": 9,
-      "estimated_incidents_per_40_capacity": 0.189,
+      "estimated_incidents_per_40_capacity": 0.192,
       "confidence": "high",
       "has_reports": false
     },
@@ -787,7 +803,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 150,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.789,
+      "estimated_incidents_per_40_capacity": 0.783,
       "confidence": "high",
       "has_reports": false
     },
@@ -797,7 +813,7 @@
       "lat": 30.613432,
       "lon": -96.337687,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -813,7 +829,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 60,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.249,
+      "estimated_incidents_per_40_capacity": 0.293,
       "confidence": "high",
       "has_reports": false
     },
@@ -823,7 +839,7 @@
       "lat": 30.618401,
       "lon": -96.33833,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -839,7 +855,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 106,
       "rack_count": 5,
-      "estimated_incidents_per_40_capacity": 0.224,
+      "estimated_incidents_per_40_capacity": 0.227,
       "confidence": "high",
       "has_reports": false
     },
@@ -849,7 +865,7 @@
       "lat": 30.604696,
       "lon": -96.355896,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -864,7 +880,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.218,
+      "estimated_incidents_per_40_capacity": 0.26,
       "confidence": "medium",
       "has_reports": false
     },
@@ -874,7 +890,7 @@
       "lat": 30.60028,
       "lon": -96.359564,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -884,7 +900,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 7,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -894,7 +910,7 @@
       "lat": 30.622246,
       "lon": -96.357338,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -904,7 +920,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -914,7 +930,7 @@
       "lat": 30.617773,
       "lon": -96.354459,
       "status": "no_reports",
-      "grade": "D",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -928,7 +944,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 24,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.359,
+      "estimated_incidents_per_40_capacity": 0.371,
       "confidence": "medium",
       "has_reports": false
     },
@@ -952,7 +968,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 50,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.279,
+      "estimated_incidents_per_40_capacity": 0.347,
       "confidence": "medium",
       "has_reports": false
     },
@@ -978,7 +994,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.466,
+      "estimated_incidents_per_40_capacity": 0.541,
       "confidence": "high",
       "has_reports": false
     },
@@ -988,7 +1004,7 @@
       "lat": 30.611445,
       "lon": -96.348316,
       "status": "no_reports",
-      "grade": "D",
+      "grade": "F",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -1004,7 +1020,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 370,
       "rack_count": 4,
-      "estimated_incidents_per_40_capacity": 0.621,
+      "estimated_incidents_per_40_capacity": 0.746,
       "confidence": "high",
       "has_reports": false
     },
@@ -1014,14 +1030,14 @@
       "lat": 30.604675,
       "lon": -96.342109,
       "status": "no_reports",
-      "grade": "F",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
         "neighbor_zone_ids": [
           "zone-085",
-          "zone-005",
-          "zone-075"
+          "zone-057",
+          "zone-005"
         ],
         "neighbor_count": 3,
         "nearest_neighbor_m": 429
@@ -1030,7 +1046,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 80,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.861,
+      "estimated_incidents_per_40_capacity": 0.225,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1040,22 +1056,23 @@
       "lat": 30.60187,
       "lon": -96.349087,
       "status": "no_reports",
-      "grade": "F",
+      "grade": "D",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
         "neighbor_zone_ids": [
+          "zone-057",
           "zone-065",
           "zone-075"
         ],
-        "neighbor_count": 2,
-        "nearest_neighbor_m": 419
+        "neighbor_count": 3,
+        "nearest_neighbor_m": 408
       },
       "incident_count": 0,
       "weighted_incident_count": 0.0,
       "rack_capacity": 40,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 1.073,
+      "estimated_incidents_per_40_capacity": 0.715,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1079,7 +1096,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.279,
+      "estimated_incidents_per_40_capacity": 0.347,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1105,7 +1122,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 75,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.37,
+      "estimated_incidents_per_40_capacity": 0.38,
       "confidence": "high",
       "has_reports": false
     },
@@ -1120,17 +1137,18 @@
       "estimate_basis": {
         "method": "nearby_zones",
         "neighbor_zone_ids": [
-          "zone-075"
+          "zone-075",
+          "zone-057"
         ],
-        "neighbor_count": 1,
+        "neighbor_count": 2,
         "nearest_neighbor_m": 275
       },
       "incident_count": 0,
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 2.334,
-      "confidence": "medium",
+      "estimated_incidents_per_40_capacity": 1.388,
+      "confidence": "high",
       "has_reports": false
     },
     {
@@ -1139,7 +1157,7 @@
       "lat": 30.601957,
       "lon": -96.354377,
       "status": "no_reports",
-      "grade": "A",
+      "grade": "A+",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -1153,7 +1171,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 100,
       "rack_count": 5,
-      "estimated_incidents_per_40_capacity": 0.123,
+      "estimated_incidents_per_40_capacity": 0.127,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1163,7 +1181,7 @@
       "lat": 30.615369,
       "lon": -96.369003,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -1173,7 +1191,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 12,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -1199,7 +1217,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 120,
       "rack_count": 4,
-      "estimated_incidents_per_40_capacity": 0.207,
+      "estimated_incidents_per_40_capacity": 0.21,
       "confidence": "high",
       "has_reports": false
     },
@@ -1209,7 +1227,7 @@
       "lat": 30.619062,
       "lon": -96.365379,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -1219,7 +1237,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 4,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -1229,7 +1247,7 @@
       "lat": 30.621444,
       "lon": -96.359341,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -1239,7 +1257,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 13,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -1249,7 +1267,7 @@
       "lat": 30.614525,
       "lon": -96.352861,
       "status": "no_reports",
-      "grade": "D",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -1263,7 +1281,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.359,
+      "estimated_incidents_per_40_capacity": 0.371,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1273,7 +1291,7 @@
       "lat": 30.611718,
       "lon": -96.356874,
       "status": "no_reports",
-      "grade": "D",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -1288,7 +1306,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 230,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.325,
+      "estimated_incidents_per_40_capacity": 0.36,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1312,33 +1330,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.279,
-      "confidence": "medium",
-      "has_reports": false
-    },
-    {
-      "id": "zone-057",
-      "name": "Reed Arena",
-      "lat": 30.605169,
-      "lon": -96.347232,
-      "status": "no_reports",
-      "grade": "D",
-      "estimated": true,
-      "estimate_basis": {
-        "method": "nearby_zones",
-        "neighbor_zone_ids": [
-          "zone-065",
-          "zone-083",
-          "zone-005"
-        ],
-        "neighbor_count": 3,
-        "nearest_neighbor_m": 350
-      },
-      "incident_count": 0,
-      "weighted_incident_count": 0.0,
-      "rack_capacity": 420,
-      "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.372,
+      "estimated_incidents_per_40_capacity": 0.347,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1348,14 +1340,14 @@
       "lat": 30.606162,
       "lon": -96.342904,
       "status": "no_reports",
-      "grade": "C",
+      "grade": "B",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
         "neighbor_zone_ids": [
           "zone-005",
-          "zone-085",
-          "zone-061"
+          "zone-057",
+          "zone-085"
         ],
         "neighbor_count": 3,
         "nearest_neighbor_m": 321
@@ -1364,7 +1356,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 30,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.279,
+      "estimated_incidents_per_40_capacity": 0.216,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1390,7 +1382,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 700,
       "rack_count": 4,
-      "estimated_incidents_per_40_capacity": 0.369,
+      "estimated_incidents_per_40_capacity": 0.399,
       "confidence": "high",
       "has_reports": false
     },
@@ -1400,23 +1392,24 @@
       "lat": 30.603648,
       "lon": -96.345833,
       "status": "no_reports",
-      "grade": "F",
+      "grade": "D",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
         "neighbor_zone_ids": [
+          "zone-057",
           "zone-075",
           "zone-065"
         ],
-        "neighbor_count": 2,
-        "nearest_neighbor_m": 452
+        "neighbor_count": 3,
+        "nearest_neighbor_m": 216
       },
       "incident_count": 0,
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 1.299,
-      "confidence": "medium",
+      "estimated_incidents_per_40_capacity": 0.689,
+      "confidence": "high",
       "has_reports": false
     },
     {
@@ -1425,22 +1418,23 @@
       "lat": 30.604746,
       "lon": -96.34917,
       "status": "no_reports",
-      "grade": "D",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
         "neighbor_zone_ids": [
           "zone-065",
+          "zone-057",
           "zone-083"
         ],
-        "neighbor_count": 2,
+        "neighbor_count": 3,
         "nearest_neighbor_m": 176
       },
       "incident_count": 0,
       "weighted_incident_count": 0.0,
       "rack_capacity": 140,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.349,
+      "estimated_incidents_per_40_capacity": 0.289,
       "confidence": "high",
       "has_reports": false
     },
@@ -1466,7 +1460,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 140,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.56,
+      "estimated_incidents_per_40_capacity": 0.644,
       "confidence": "high",
       "has_reports": false
     },
@@ -1476,7 +1470,7 @@
       "lat": 30.601718,
       "lon": -96.357255,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -1486,7 +1480,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -1496,7 +1490,7 @@
       "lat": 30.618205,
       "lon": -96.356438,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -1506,7 +1500,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -1532,7 +1526,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 40,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.527,
+      "estimated_incidents_per_40_capacity": 0.586,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1558,7 +1552,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 290,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.37,
+      "estimated_incidents_per_40_capacity": 0.443,
       "confidence": "high",
       "has_reports": false
     },
@@ -1568,7 +1562,7 @@
       "lat": 30.618189,
       "lon": -96.360957,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -1578,7 +1572,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 17,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -1588,7 +1582,7 @@
       "lat": 30.647281,
       "lon": -96.475125,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -1598,7 +1592,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -1608,7 +1602,7 @@
       "lat": 30.642075,
       "lon": -96.468563,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -1618,7 +1612,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 40,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -1642,7 +1636,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 2.334,
+      "estimated_incidents_per_40_capacity": 2.296,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1652,7 +1646,7 @@
       "lat": 30.614021,
       "lon": -96.346555,
       "status": "no_reports",
-      "grade": "D",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -1668,7 +1662,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.388,
+      "estimated_incidents_per_40_capacity": 0.364,
       "confidence": "high",
       "has_reports": false
     },
@@ -1694,7 +1688,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.212,
+      "estimated_incidents_per_40_capacity": 0.216,
       "confidence": "high",
       "has_reports": false
     },
@@ -1704,7 +1698,7 @@
       "lat": 30.620544,
       "lon": -96.335911,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -1720,7 +1714,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.226,
+      "estimated_incidents_per_40_capacity": 0.23,
       "confidence": "high",
       "has_reports": false
     },
@@ -1730,7 +1724,7 @@
       "lat": 30.598109,
       "lon": -96.351897,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -1740,7 +1734,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 50,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -1757,7 +1751,7 @@
         "neighbor_zone_ids": [
           "zone-065",
           "zone-083",
-          "zone-056"
+          "zone-057"
         ],
         "neighbor_count": 3,
         "nearest_neighbor_m": 257
@@ -1766,7 +1760,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.447,
+      "estimated_incidents_per_40_capacity": 0.472,
       "confidence": "high",
       "has_reports": false
     },
@@ -1792,7 +1786,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 300,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.544,
+      "estimated_incidents_per_40_capacity": 0.648,
       "confidence": "high",
       "has_reports": false
     },
@@ -1818,7 +1812,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 6,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.595,
+      "estimated_incidents_per_40_capacity": 0.6,
       "confidence": "high",
       "has_reports": false
     },
@@ -1844,7 +1838,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 60,
       "rack_count": 4,
-      "estimated_incidents_per_40_capacity": 0.858,
+      "estimated_incidents_per_40_capacity": 0.852,
       "confidence": "high",
       "has_reports": false
     },
@@ -1854,7 +1848,7 @@
       "lat": 30.620661,
       "lon": -96.356581,
       "status": "no_reports",
-      "grade": "B",
+      "grade": "C",
       "estimated": true,
       "estimate_basis": {
         "method": "campus_average",
@@ -1864,7 +1858,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.248,
       "confidence": "low",
       "has_reports": false
     },
@@ -1881,7 +1875,7 @@
         "neighbor_zone_ids": [
           "zone-083",
           "zone-065",
-          "zone-005"
+          "zone-057"
         ],
         "neighbor_count": 3,
         "nearest_neighbor_m": 154
@@ -1890,7 +1884,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 80,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.598,
+      "estimated_incidents_per_40_capacity": 0.681,
       "confidence": "high",
       "has_reports": false
     },
@@ -1905,17 +1899,18 @@
       "estimate_basis": {
         "method": "nearby_zones",
         "neighbor_zone_ids": [
-          "zone-075"
+          "zone-075",
+          "zone-057"
         ],
-        "neighbor_count": 1,
+        "neighbor_count": 2,
         "nearest_neighbor_m": 252
       },
       "incident_count": 0,
       "weighted_incident_count": 0.0,
       "rack_capacity": 2,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 2.334,
-      "confidence": "medium",
+      "estimated_incidents_per_40_capacity": 1.542,
+      "confidence": "high",
       "has_reports": false
     },
     {
@@ -1924,23 +1919,24 @@
       "lat": 30.602686,
       "lon": -96.347202,
       "status": "no_reports",
-      "grade": "F",
+      "grade": "D",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
         "neighbor_zone_ids": [
+          "zone-057",
           "zone-075",
           "zone-065"
         ],
-        "neighbor_count": 2,
-        "nearest_neighbor_m": 452
+        "neighbor_count": 3,
+        "nearest_neighbor_m": 276
       },
       "incident_count": 0,
       "weighted_incident_count": 0.0,
       "rack_capacity": 150,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 1.234,
-      "confidence": "medium",
+      "estimated_incidents_per_40_capacity": 0.734,
+      "confidence": "high",
       "has_reports": false
     }
   ]
