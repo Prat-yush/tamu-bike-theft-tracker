@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T14:57:03.743141+00:00",
+  "generated_at": "2026-12-02T01:00:32.418025+00:00",
   "methodology": {
     "recency_halflife_days": 365,
     "prior_strength_capacity_units": 3.0,
     "capacity_unit": 40,
-    "campus_wide_rate_per_40_capacity": 0.2475,
+    "campus_wide_rate_per_40_capacity": 0.2442,
     "data_coverage_months": 22,
     "neighbor_max_m": 600,
     "neighbor_k": 3
@@ -22,7 +22,7 @@
       "weighted_incident_count": 1.64,
       "rack_capacity": 820,
       "rack_count": 6,
-      "smoothed_incidents_per_40_capacity": 0.102,
+      "smoothed_incidents_per_40_capacity": 0.101,
       "confidence": "high",
       "has_reports": true
     },
@@ -38,7 +38,7 @@
       "weighted_incident_count": 0.72,
       "rack_capacity": 370,
       "rack_count": 9,
-      "smoothed_incidents_per_40_capacity": 0.12,
+      "smoothed_incidents_per_40_capacity": 0.119,
       "confidence": "high",
       "has_reports": true
     },
@@ -51,10 +51,10 @@
       "grade": "A+",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.65,
+      "weighted_incident_count": 0.64,
       "rack_capacity": 318,
       "rack_count": 4,
-      "smoothed_incidents_per_40_capacity": 0.127,
+      "smoothed_incidents_per_40_capacity": 0.126,
       "confidence": "medium",
       "has_reports": true
     },
@@ -70,7 +70,7 @@
       "weighted_incident_count": 0.97,
       "rack_capacity": 420,
       "rack_count": 2,
-      "smoothed_incidents_per_40_capacity": 0.127,
+      "smoothed_incidents_per_40_capacity": 0.126,
       "confidence": "high",
       "has_reports": true
     },
@@ -83,10 +83,10 @@
       "grade": "A",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.7,
+      "weighted_incident_count": 0.69,
       "rack_capacity": 320,
       "rack_count": 5,
-      "smoothed_incidents_per_40_capacity": 0.131,
+      "smoothed_incidents_per_40_capacity": 0.129,
       "confidence": "medium",
       "has_reports": true
     },
@@ -99,10 +99,10 @@
       "grade": "A",
       "estimated": false,
       "incident_count": 2,
-      "weighted_incident_count": 1.9,
+      "weighted_incident_count": 1.89,
       "rack_capacity": 680,
       "rack_count": 14,
-      "smoothed_incidents_per_40_capacity": 0.132,
+      "smoothed_incidents_per_40_capacity": 0.131,
       "confidence": "high",
       "has_reports": true
     },
@@ -118,7 +118,7 @@
       "weighted_incident_count": 1.11,
       "rack_capacity": 340,
       "rack_count": 4,
-      "smoothed_incidents_per_40_capacity": 0.161,
+      "smoothed_incidents_per_40_capacity": 0.16,
       "confidence": "medium",
       "has_reports": true
     },
@@ -134,7 +134,7 @@
       "weighted_incident_count": 0.92,
       "rack_capacity": 280,
       "rack_count": 2,
-      "smoothed_incidents_per_40_capacity": 0.166,
+      "smoothed_incidents_per_40_capacity": 0.165,
       "confidence": "medium",
       "has_reports": true
     },
@@ -150,7 +150,7 @@
       "weighted_incident_count": 1.85,
       "rack_capacity": 500,
       "rack_count": 7,
-      "smoothed_incidents_per_40_capacity": 0.168,
+      "smoothed_incidents_per_40_capacity": 0.166,
       "confidence": "high",
       "has_reports": true
     },
@@ -163,10 +163,10 @@
       "grade": "B",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.5,
+      "weighted_incident_count": 0.49,
       "rack_capacity": 160,
       "rack_count": 4,
-      "smoothed_incidents_per_40_capacity": 0.177,
+      "smoothed_incidents_per_40_capacity": 0.175,
       "confidence": "medium",
       "has_reports": true
     },
@@ -179,10 +179,10 @@
       "grade": "B",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.87,
+      "weighted_incident_count": 0.86,
       "rack_capacity": 240,
       "rack_count": 6,
-      "smoothed_incidents_per_40_capacity": 0.179,
+      "smoothed_incidents_per_40_capacity": 0.177,
       "confidence": "medium",
       "has_reports": true
     },
@@ -195,10 +195,10 @@
       "grade": "B",
       "estimated": false,
       "incident_count": 3,
-      "weighted_incident_count": 1.79,
+      "weighted_incident_count": 1.78,
       "rack_capacity": 440,
       "rack_count": 5,
-      "smoothed_incidents_per_40_capacity": 0.181,
+      "smoothed_incidents_per_40_capacity": 0.18,
       "confidence": "high",
       "has_reports": true
     },
@@ -211,10 +211,10 @@
       "grade": "B",
       "estimated": false,
       "incident_count": 3,
-      "weighted_incident_count": 1.98,
+      "weighted_incident_count": 1.97,
       "rack_capacity": 480,
       "rack_count": 8,
-      "smoothed_incidents_per_40_capacity": 0.181,
+      "smoothed_incidents_per_40_capacity": 0.18,
       "confidence": "high",
       "has_reports": true
     },
@@ -227,10 +227,10 @@
       "grade": "B",
       "estimated": false,
       "incident_count": 3,
-      "weighted_incident_count": 2.82,
+      "weighted_incident_count": 2.8,
       "rack_capacity": 600,
       "rack_count": 5,
-      "smoothed_incidents_per_40_capacity": 0.198,
+      "smoothed_incidents_per_40_capacity": 0.197,
       "confidence": "high",
       "has_reports": true
     },
@@ -243,10 +243,10 @@
       "grade": "B",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.5,
+      "weighted_incident_count": 0.49,
       "rack_capacity": 120,
       "rack_count": 4,
-      "smoothed_incidents_per_40_capacity": 0.206,
+      "smoothed_incidents_per_40_capacity": 0.204,
       "confidence": "medium",
       "has_reports": true
     },
@@ -262,7 +262,7 @@
       "weighted_incident_count": 0.7,
       "rack_capacity": 140,
       "rack_count": 2,
-      "smoothed_incidents_per_40_capacity": 0.222,
+      "smoothed_incidents_per_40_capacity": 0.22,
       "confidence": "medium",
       "has_reports": true
     },
@@ -278,7 +278,7 @@
       "weighted_incident_count": 1.4,
       "rack_capacity": 176,
       "rack_count": 8,
-      "smoothed_incidents_per_40_capacity": 0.29,
+      "smoothed_incidents_per_40_capacity": 0.288,
       "confidence": "medium",
       "has_reports": true
     },
@@ -291,10 +291,10 @@
       "grade": "C",
       "estimated": false,
       "incident_count": 6,
-      "weighted_incident_count": 4.68,
+      "weighted_incident_count": 4.66,
       "rack_capacity": 620,
       "rack_count": 12,
-      "smoothed_incidents_per_40_capacity": 0.293,
+      "smoothed_incidents_per_40_capacity": 0.291,
       "confidence": "high",
       "has_reports": true
     },
@@ -307,10 +307,10 @@
       "grade": "C",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.94,
+      "weighted_incident_count": 0.93,
       "rack_capacity": 100,
       "rack_count": 3,
-      "smoothed_incidents_per_40_capacity": 0.306,
+      "smoothed_incidents_per_40_capacity": 0.303,
       "confidence": "low",
       "has_reports": true
     },
@@ -323,10 +323,10 @@
       "grade": "C",
       "estimated": false,
       "incident_count": 5,
-      "weighted_incident_count": 3.54,
+      "weighted_incident_count": 3.52,
       "rack_capacity": 400,
       "rack_count": 3,
-      "smoothed_incidents_per_40_capacity": 0.329,
+      "smoothed_incidents_per_40_capacity": 0.327,
       "confidence": "high",
       "has_reports": true
     },
@@ -339,10 +339,10 @@
       "grade": "C",
       "estimated": false,
       "incident_count": 1,
-      "weighted_incident_count": 0.52,
+      "weighted_incident_count": 0.51,
       "rack_capacity": 30,
       "rack_count": 1,
-      "smoothed_incidents_per_40_capacity": 0.336,
+      "smoothed_incidents_per_40_capacity": 0.332,
       "confidence": "low",
       "has_reports": true
     },
@@ -355,10 +355,10 @@
       "grade": "C",
       "estimated": false,
       "incident_count": 10,
-      "weighted_incident_count": 8.53,
+      "weighted_incident_count": 8.49,
       "rack_capacity": 950,
       "rack_count": 6,
-      "smoothed_incidents_per_40_capacity": 0.347,
+      "smoothed_incidents_per_40_capacity": 0.345,
       "confidence": "high",
       "has_reports": true
     },
@@ -374,7 +374,7 @@
       "weighted_incident_count": 0.65,
       "rack_capacity": 30,
       "rack_count": 2,
-      "smoothed_incidents_per_40_capacity": 0.371,
+      "smoothed_incidents_per_40_capacity": 0.368,
       "confidence": "low",
       "has_reports": true
     },
@@ -387,10 +387,10 @@
       "grade": "D",
       "estimated": false,
       "incident_count": 9,
-      "weighted_incident_count": 6.18,
+      "weighted_incident_count": 6.15,
       "rack_capacity": 550,
       "rack_count": 6,
-      "smoothed_incidents_per_40_capacity": 0.413,
+      "smoothed_incidents_per_40_capacity": 0.411,
       "confidence": "high",
       "has_reports": true
     },
@@ -403,10 +403,10 @@
       "grade": "D",
       "estimated": false,
       "incident_count": 5,
-      "weighted_incident_count": 3.65,
+      "weighted_incident_count": 3.64,
       "rack_capacity": 240,
       "rack_count": 5,
-      "smoothed_incidents_per_40_capacity": 0.489,
+      "smoothed_incidents_per_40_capacity": 0.486,
       "confidence": "medium",
       "has_reports": true
     },
@@ -419,10 +419,10 @@
       "grade": "D",
       "estimated": false,
       "incident_count": 2,
-      "weighted_incident_count": 1.14,
+      "weighted_incident_count": 1.13,
       "rack_capacity": 14,
       "rack_count": 1,
-      "smoothed_incidents_per_40_capacity": 0.561,
+      "smoothed_incidents_per_40_capacity": 0.557,
       "confidence": "low",
       "has_reports": true
     },
@@ -434,11 +434,11 @@
       "status": "rated",
       "grade": "D",
       "estimated": false,
-      "incident_count": 9,
-      "weighted_incident_count": 7.55,
+      "incident_count": 8,
+      "weighted_incident_count": 6.63,
       "rack_capacity": 386,
       "rack_count": 11,
-      "smoothed_incidents_per_40_capacity": 0.655,
+      "smoothed_incidents_per_40_capacity": 0.582,
       "confidence": "high",
       "has_reports": true
     },
@@ -451,10 +451,10 @@
       "grade": "D",
       "estimated": false,
       "incident_count": 2,
-      "weighted_incident_count": 1.58,
+      "weighted_incident_count": 1.57,
       "rack_capacity": 6,
       "rack_count": 1,
-      "smoothed_incidents_per_40_capacity": 0.736,
+      "smoothed_incidents_per_40_capacity": 0.731,
       "confidence": "low",
       "has_reports": true
     },
@@ -467,10 +467,10 @@
       "grade": "F",
       "estimated": false,
       "incident_count": 6,
-      "weighted_incident_count": 5.08,
+      "weighted_incident_count": 5.05,
       "rack_capacity": 80,
       "rack_count": 2,
-      "smoothed_incidents_per_40_capacity": 1.164,
+      "smoothed_incidents_per_40_capacity": 1.157,
       "confidence": "low",
       "has_reports": true
     },
@@ -483,10 +483,10 @@
       "grade": "F",
       "estimated": false,
       "incident_count": 24,
-      "weighted_incident_count": 16.11,
+      "weighted_incident_count": 16.03,
       "rack_capacity": 370,
       "rack_count": 5,
-      "smoothed_incidents_per_40_capacity": 1.376,
+      "smoothed_incidents_per_40_capacity": 1.369,
       "confidence": "high",
       "has_reports": true
     },
@@ -499,10 +499,10 @@
       "grade": "F",
       "estimated": false,
       "incident_count": 8,
-      "weighted_incident_count": 4.56,
+      "weighted_incident_count": 4.54,
       "rack_capacity": 10,
       "rack_count": 1,
-      "smoothed_incidents_per_40_capacity": 1.631,
+      "smoothed_incidents_per_40_capacity": 1.621,
       "confidence": "low",
       "has_reports": true
     },
@@ -515,10 +515,10 @@
       "grade": "F",
       "estimated": false,
       "incident_count": 10,
-      "weighted_incident_count": 7.24,
+      "weighted_incident_count": 7.21,
       "rack_capacity": 75,
       "rack_count": 22,
-      "smoothed_incidents_per_40_capacity": 1.638,
+      "smoothed_incidents_per_40_capacity": 1.629,
       "confidence": "low",
       "has_reports": true
     },
@@ -531,10 +531,10 @@
       "grade": "F",
       "estimated": false,
       "incident_count": 9,
-      "weighted_incident_count": 6.72,
+      "weighted_incident_count": 6.69,
       "rack_capacity": 10,
       "rack_count": 1,
-      "smoothed_incidents_per_40_capacity": 2.296,
+      "smoothed_incidents_per_40_capacity": 2.284,
       "confidence": "low",
       "has_reports": true
     },
@@ -560,7 +560,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 800,
       "rack_count": 10,
-      "estimated_incidents_per_40_capacity": 0.221,
+      "estimated_incidents_per_40_capacity": 0.219,
       "confidence": "high",
       "has_reports": false
     },
@@ -585,7 +585,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 472,
       "rack_count": 17,
-      "estimated_incidents_per_40_capacity": 1.22,
+      "estimated_incidents_per_40_capacity": 1.213,
       "confidence": "high",
       "has_reports": false
     },
@@ -595,7 +595,7 @@
       "lat": 30.61596,
       "lon": -96.352508,
       "status": "no_reports",
-      "grade": "C",
+      "grade": "D",
       "estimated": true,
       "estimate_basis": {
         "method": "nearby_zones",
@@ -609,7 +609,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 30,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.371,
+      "estimated_incidents_per_40_capacity": 0.368,
       "confidence": "medium",
       "has_reports": false
     },
@@ -635,7 +635,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.421,
+      "estimated_incidents_per_40_capacity": 0.4,
       "confidence": "medium",
       "has_reports": false
     },
@@ -660,7 +660,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.363,
+      "estimated_incidents_per_40_capacity": 0.36,
       "confidence": "high",
       "has_reports": false
     },
@@ -685,7 +685,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.224,
+      "estimated_incidents_per_40_capacity": 0.223,
       "confidence": "medium",
       "has_reports": false
     },
@@ -705,7 +705,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 4,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -725,7 +725,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 40,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -751,7 +751,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 250,
       "rack_count": 5,
-      "estimated_incidents_per_40_capacity": 0.761,
+      "estimated_incidents_per_40_capacity": 0.756,
       "confidence": "high",
       "has_reports": false
     },
@@ -777,7 +777,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 450,
       "rack_count": 9,
-      "estimated_incidents_per_40_capacity": 0.192,
+      "estimated_incidents_per_40_capacity": 0.191,
       "confidence": "high",
       "has_reports": false
     },
@@ -803,7 +803,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 150,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.783,
+      "estimated_incidents_per_40_capacity": 0.778,
       "confidence": "high",
       "has_reports": false
     },
@@ -829,7 +829,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 60,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.293,
+      "estimated_incidents_per_40_capacity": 0.291,
       "confidence": "high",
       "has_reports": false
     },
@@ -855,7 +855,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 106,
       "rack_count": 5,
-      "estimated_incidents_per_40_capacity": 0.227,
+      "estimated_incidents_per_40_capacity": 0.225,
       "confidence": "high",
       "has_reports": false
     },
@@ -880,7 +880,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.26,
+      "estimated_incidents_per_40_capacity": 0.259,
       "confidence": "medium",
       "has_reports": false
     },
@@ -900,7 +900,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 7,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -920,7 +920,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -944,7 +944,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 24,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.371,
+      "estimated_incidents_per_40_capacity": 0.368,
       "confidence": "medium",
       "has_reports": false
     },
@@ -968,7 +968,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 50,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.347,
+      "estimated_incidents_per_40_capacity": 0.345,
       "confidence": "medium",
       "has_reports": false
     },
@@ -994,7 +994,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.541,
+      "estimated_incidents_per_40_capacity": 0.538,
       "confidence": "high",
       "has_reports": false
     },
@@ -1020,7 +1020,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 370,
       "rack_count": 4,
-      "estimated_incidents_per_40_capacity": 0.746,
+      "estimated_incidents_per_40_capacity": 0.742,
       "confidence": "high",
       "has_reports": false
     },
@@ -1046,7 +1046,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 80,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.225,
+      "estimated_incidents_per_40_capacity": 0.224,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1072,7 +1072,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 40,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.715,
+      "estimated_incidents_per_40_capacity": 0.711,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1096,7 +1096,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.347,
+      "estimated_incidents_per_40_capacity": 0.345,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1122,7 +1122,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 75,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.38,
+      "estimated_incidents_per_40_capacity": 0.377,
       "confidence": "high",
       "has_reports": false
     },
@@ -1147,7 +1147,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 1.388,
+      "estimated_incidents_per_40_capacity": 1.38,
       "confidence": "high",
       "has_reports": false
     },
@@ -1171,7 +1171,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 100,
       "rack_count": 5,
-      "estimated_incidents_per_40_capacity": 0.127,
+      "estimated_incidents_per_40_capacity": 0.126,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1191,7 +1191,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 12,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -1217,7 +1217,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 120,
       "rack_count": 4,
-      "estimated_incidents_per_40_capacity": 0.21,
+      "estimated_incidents_per_40_capacity": 0.208,
       "confidence": "high",
       "has_reports": false
     },
@@ -1237,7 +1237,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 4,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -1257,7 +1257,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 13,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -1281,7 +1281,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.371,
+      "estimated_incidents_per_40_capacity": 0.368,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1306,7 +1306,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 230,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.36,
+      "estimated_incidents_per_40_capacity": 0.358,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1330,7 +1330,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.347,
+      "estimated_incidents_per_40_capacity": 0.345,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1356,7 +1356,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 30,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.216,
+      "estimated_incidents_per_40_capacity": 0.215,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1382,7 +1382,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 700,
       "rack_count": 4,
-      "estimated_incidents_per_40_capacity": 0.399,
+      "estimated_incidents_per_40_capacity": 0.396,
       "confidence": "high",
       "has_reports": false
     },
@@ -1408,7 +1408,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.689,
+      "estimated_incidents_per_40_capacity": 0.685,
       "confidence": "high",
       "has_reports": false
     },
@@ -1434,7 +1434,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 140,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.289,
+      "estimated_incidents_per_40_capacity": 0.287,
       "confidence": "high",
       "has_reports": false
     },
@@ -1460,7 +1460,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 140,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.644,
+      "estimated_incidents_per_40_capacity": 0.64,
       "confidence": "high",
       "has_reports": false
     },
@@ -1480,7 +1480,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -1500,7 +1500,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -1526,7 +1526,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 40,
       "rack_count": 3,
-      "estimated_incidents_per_40_capacity": 0.586,
+      "estimated_incidents_per_40_capacity": 0.582,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1552,7 +1552,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 290,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.443,
+      "estimated_incidents_per_40_capacity": 0.44,
       "confidence": "high",
       "has_reports": false
     },
@@ -1572,7 +1572,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 17,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -1592,7 +1592,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -1612,7 +1612,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 40,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -1636,7 +1636,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 2.296,
+      "estimated_incidents_per_40_capacity": 2.284,
       "confidence": "medium",
       "has_reports": false
     },
@@ -1662,7 +1662,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.364,
+      "estimated_incidents_per_40_capacity": 0.342,
       "confidence": "high",
       "has_reports": false
     },
@@ -1688,7 +1688,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.216,
+      "estimated_incidents_per_40_capacity": 0.214,
       "confidence": "high",
       "has_reports": false
     },
@@ -1714,7 +1714,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 20,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.23,
+      "estimated_incidents_per_40_capacity": 0.228,
       "confidence": "high",
       "has_reports": false
     },
@@ -1734,7 +1734,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 50,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -1760,7 +1760,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.472,
+      "estimated_incidents_per_40_capacity": 0.469,
       "confidence": "high",
       "has_reports": false
     },
@@ -1786,7 +1786,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 300,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.648,
+      "estimated_incidents_per_40_capacity": 0.644,
       "confidence": "high",
       "has_reports": false
     },
@@ -1812,7 +1812,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 6,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.6,
+      "estimated_incidents_per_40_capacity": 0.595,
       "confidence": "high",
       "has_reports": false
     },
@@ -1838,7 +1838,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 60,
       "rack_count": 4,
-      "estimated_incidents_per_40_capacity": 0.852,
+      "estimated_incidents_per_40_capacity": 0.846,
       "confidence": "high",
       "has_reports": false
     },
@@ -1858,7 +1858,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 10,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.248,
+      "estimated_incidents_per_40_capacity": 0.244,
       "confidence": "low",
       "has_reports": false
     },
@@ -1884,7 +1884,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 80,
       "rack_count": 2,
-      "estimated_incidents_per_40_capacity": 0.681,
+      "estimated_incidents_per_40_capacity": 0.677,
       "confidence": "high",
       "has_reports": false
     },
@@ -1909,7 +1909,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 2,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 1.542,
+      "estimated_incidents_per_40_capacity": 1.533,
       "confidence": "high",
       "has_reports": false
     },
@@ -1935,7 +1935,7 @@
       "weighted_incident_count": 0.0,
       "rack_capacity": 150,
       "rack_count": 1,
-      "estimated_incidents_per_40_capacity": 0.734,
+      "estimated_incidents_per_40_capacity": 0.729,
       "confidence": "high",
       "has_reports": false
     }
